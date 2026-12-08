@@ -1,35 +1,82 @@
-# 👋 Olá! Eu sou o Lucas Estevam Rodrigues
+# 👋 Olá, eu sou Lucas Estevam Rodrigues!
 
-🎓 Estudante de Programação  
-💻 Focado em Desenvolvimento Web e Lógica de Programação  
-🚀 Buscando oportunidade como **Menor Aprendiz em TI**  
-🌍 Disponível para trabalho remoto ou híbrido (presencial apenas em BH)  
-🌎 Inglês intermediário
+### 🎓 Engenharia de Software | UniBH
+### 💻 Programação • Desenvolvimento Web • Inteligência Artificial
 
 ---
 
-## 🧠 O que estou estudando atualmente?
+## 👨‍💻 Sobre mim
 
-- Lógica de Programação   
-- Python e Java  
-- Git e GitHub  
-- Pensamento Computacional
+Sou ingressante em Engenharia de Software no UniBH, com início previsto para 2027.
 
----
+Estou construindo minha formação técnica com foco em programação, desenvolvimento de software, inteligência artificial e automação de processos.
 
-## 📚 Repositórios em destaque
+Tenho interesse em transformar problemas reais em soluções tecnológicas, desenvolvendo minhas habilidades por meio de estudos e projetos práticos.
 
-- [Exercícios de Lógica de Programação](https://github.com/Lucas1708-coder/logica_de_programa--o)
-
----
-
-## 🎯 Objetivo profissional
-
-Construir minha carreira na área de tecnologia, começando como **Menor Aprendiz em TI**, desenvolvendo habilidades práticas e evoluindo como programador.
+- 📍 Belo Horizonte, Minas Gerais, Brasil.
+- 🎓 Ensino Médio concluído em 2026.
+- 🚀 Buscando minha primeira oportunidade profissional em TI.
+- 🌎 Disponível para trabalho presencial, híbrido e remoto.
+- 📚 Inglês básico.
 
 ---
 
-## 📬 Onde me encontrar?
+## 🛠️ Tecnologias no meu plano de estudos
 
-🔗 LinkedIn: https://www.linkedin.com/in/lucas-estevam-rodrigues-programador  
-📁 GitHub: https://github.com/Lucas1708-coder
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+> Tecnologias em formação e aprendizado, com foco no desenvolvimento de autonomia técnica.
+
+---
+
+## 🤖 Inteligência Artificial
+
+- Inteligência artificial generativa.
+- Fundamentos de engenharia de prompts.
+- Conceitos de agentes de IA.
+- Automação de processos.
+- Desenvolvimento de protótipos com apoio de IA.
+
+---
+
+## 📚 Projetos e portfólio
+
+Meu portfólio está em construção. Utilizo o GitHub para documentar meus estudos, exercícios, projetos e minha evolução técnica.
+
+### Próximos projetos
+
+- [ ] Calculadora em Python.
+- [ ] Sistema de controle financeiro pessoal.
+- [ ] Site de portfólio profissional.
+- [ ] Gerenciador de tarefas.
+- [ ] Sistema de cadastro com banco de dados.
+- [ ] Jarvis — Assistente pessoal com inteligência artificial.
+
+[Conheça meus repositórios](https://github.com/Lucas1708-coder?tab=repositories)
+
+---
+
+## 🎯 Objetivos profissionais
+
+- Construir uma base sólida em Engenharia de Software.
+- Desenvolver autonomia em programação.
+- Aprender boas práticas de desenvolvimento.
+- Participar de projetos reais de tecnologia.
+- Conquistar minha primeira oportunidade de estágio em TI.
+
+---
+
+## 📫 Entre em contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-estevam-rodrigues-programador)
+
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucasestevamrodrigues08@gmail.com)
+
+---
+
+**Aprendendo, desenvolvendo e evoluindo continuamente.**
